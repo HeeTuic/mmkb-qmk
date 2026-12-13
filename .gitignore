@@ -1,0 +1,14 @@
+# QMK build output
+.build/
+dist/
+*.elf
+*.o
+*.d
+*.hex
+*.bin
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

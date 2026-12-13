@@ -1,0 +1,9 @@
+# Normalise line endings so sources stay LF on every platform.
+* text=auto eol=lf
+
+# Firmware and image files are binary.
+*.uf2 binary
+*.bin binary
+*.hex binary
+*.png binary
+*.jpg binary

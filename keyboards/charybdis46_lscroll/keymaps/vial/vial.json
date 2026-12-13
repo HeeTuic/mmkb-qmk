@@ -1,0 +1,164 @@
+{
+    "name": "Charybdis 46",
+    "vendorId": "0xA8F8",
+    "productId": "0x1833",
+    "customKeycodes": [
+        {
+            "name": "DPI+",
+            "title": "Increase pointer DPI",
+            "shortName": "DPI\n INC"
+        },
+        {
+            "name": "DPI-",
+            "title": "Decrease pointer DPI",
+            "shortName": "DPI\n DEC"
+        },
+        {
+            "name": "Snp DPI+",
+            "title": "Increase sniping DPI",
+            "shortName": "SNP\n INC"
+        },
+        {
+            "name": "Snp DPI-",
+            "title": "Decrease sniping DPI",
+            "shortName": "SNP\n DEC"
+        },
+        {
+            "name": "Sniping",
+            "title": "Sniping mode (hold)",
+            "shortName": "SNP"
+        },
+        {
+            "name": "Snp Tog",
+            "title": "Sniping mode (toggle)",
+            "shortName": "SNP\n TOG"
+        },
+        {
+            "name": "Scroll",
+            "title": "Drag scroll (hold)",
+            "shortName": "SCR"
+        },
+        {
+            "name": "Scrl Tog",
+            "title": "Drag scroll (toggle)",
+            "shortName": "SCR\n TOG"
+        }
+    ],
+    "matrix": {
+        "rows": 10,
+        "cols": 6
+    },
+    "layouts": {
+        "labels": [
+            [
+                "Encoder",
+                "Left"
+            ],
+            [
+                "Trackball",
+                "Right"
+            ]
+        ],
+        "keymap": [
+            [
+                "0,0",
+                "0,1",
+                "0,2",
+                "0,3",
+                "0,4",
+                "0,5",
+                {
+                    "x": 1.25
+                },
+                "5,5",
+                "5,4",
+                "5,3",
+                "5,2",
+                "5,1",
+                "5,0"
+            ],
+            [
+                "1,0",
+                "1,1",
+                "1,2",
+                "1,3",
+                "1,4",
+                "1,5",
+                {
+                    "x": 1.25
+                },
+                "6,5",
+                "6,4",
+                "6,3",
+                "6,2",
+                "6,1",
+                "6,0"
+            ],
+            [
+                "2,0",
+                "2,1",
+                "2,2",
+                "2,3",
+                "2,4",
+                "2,5",
+                {
+                    "x": 1.25
+                },
+                "7,5",
+                "7,4",
+                "7,3",
+                "7,2",
+                "7,1",
+                "7,0"
+            ],
+            [
+                "3,0",
+                "3,1",
+                "3,2",
+                "3,3",
+                "3,4",
+                "3,5",
+                {
+                    "x": 1.25
+                },
+                "8,5",
+                "8,4",
+                "8,3",
+                "8,2",
+                "8,1",
+                "8,0"
+            ],
+            [
+                {
+                    "x": 3
+                },
+                "4,3",
+                "4,4",
+                "4,1",
+                {
+                    "x": 1.25
+                },
+                "9,1",
+                "9,3"
+            ],
+            [
+                {
+                    "x": 4
+                },
+                "4,5",
+                "4,2",
+                {
+                    "x": 1.25
+                },
+                "9,5"
+            ],
+            [
+                {
+                    "x": 5
+                },
+                "0,0\n\n\n\n\n\n\n\n\ne",
+                "0,1\n\n\n\n\n\n\n\n\ne"
+            ]
+        ]
+    }
+}
